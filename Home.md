@@ -2,5 +2,6 @@
 
 Welcome to the cryptosploit wiki!
 
-* [Installation]()
-* [Usage]()
+* [Installation guide](https://github.com/SNESEAR/cryptosploit/wiki/Installation-guide)
+* [Usage of cryptosploit](https://github.com/SNESEAR/cryptosploit/wiki/Usage-of-cryptosploit)
+* [Documetation site](https://cryptosploit.re86.ru/)
